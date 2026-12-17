@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FileStore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+30809c4e006efa0b68dd706980d796ffb78343fa")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+26f37878a56045352f43afc31325e7900464d155")]
 [assembly: System.Reflection.AssemblyProductAttribute("FileStore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FileStore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

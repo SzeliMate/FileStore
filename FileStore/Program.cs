@@ -1,4 +1,4 @@
-
+using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 
 namespace FileStore
@@ -9,6 +9,10 @@ namespace FileStore
         {
             var builder = WebApplication.CreateBuilder(args);
 
+            builder.Services.AddDbContext<Models.FilestoreContext>(options =>
+            {
+                options.UseMySQL(builder.Configuration.GetConnectionString("MySql")!);
+            });
             // Add services to the container.
 
             builder.Services.AddControllers();
