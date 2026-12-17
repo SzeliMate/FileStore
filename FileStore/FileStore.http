@@ -1,0 +1,11 @@
+@FileStore_HostAddress = http://localhost:5219
+
+GET {{FileStore_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{FileStore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
